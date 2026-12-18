@@ -1,0 +1,9 @@
+{
+  "name": "barunson",
+  "version": "3.0.0",
+  "description": "바른손 사내 스킬 모음",
+  "author": {
+    "name": "Barunson"
+  },
+  "license": "MIT"
+}

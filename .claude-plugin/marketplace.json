@@ -1,0 +1,16 @@
+{
+  "name": "barunson",
+  "owner": {
+    "name": "Barunson"
+  },
+  "metadata": {
+    "description": "바른손 사내 Claude Code 플러그인"
+  },
+  "plugins": [
+    {
+      "name": "barunson",
+      "source": "./plugins/barunson",
+      "description": "바른손 사내 스킬 모음"
+    }
+  ]
+}
